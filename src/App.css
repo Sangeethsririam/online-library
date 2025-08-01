@@ -1,0 +1,199 @@
+/* Base Styling */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fefefe;
+  color: #111827;
+}
+
+.app {
+  padding: 20px;
+}
+
+/* NavBar */
+nav {
+  background-color: #1e3a8a;
+  color: white;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 20px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: color 0.3s, text-decoration 0.3s;
+}
+
+nav a:hover {
+  color: #cbd5e1;
+  text-decoration: underline;
+}
+
+/* Form Fields & Buttons */
+input[type="text"],
+input[type="url"],
+input[name] {
+  margin: 5px 0;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  box-sizing: border-box;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+}
+
+button {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 10px 16px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #059669;
+}
+
+/* Home Page Layout */
+.home-page {
+  text-align: center;
+  padding: 1rem;
+}
+
+.category-list {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  flex-wrap: wrap;
+}
+
+.category-list a {
+  background-color: #f3f4f6;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: #1e3a8a;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.category-list a:hover {
+  background-color: #e0e7ff;
+}
+
+/* Popular Books */
+.book-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.book-card {
+  border: 1px solid #ddd;
+  background-color: #ffffff;
+  padding: 1rem;
+  width: 220px;
+  text-align: center;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+
+.book-card img {
+  width: 100%;
+  height: auto;
+  max-height: 280px;
+  object-fit: contain;
+  border-radius: 6px;
+  transition: transform 0.3s ease;
+}
+
+.book-card:hover img {
+  transform: scale(1.03);
+}
+
+.book-details {
+  text-align: left;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Search Area */
+.home-search-form {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.home-search-form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  max-width: 300px;
+  transition: border 0.3s;
+}
+
+.home-search-form input:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+.home-search-form button {
+  background-color: #3b82f6;
+  margin-left: 10px;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.home-search-form button:hover {
+  background-color: #2563eb;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .book-card {
+    width: 90%;
+  }
+
+  .book-details {
+    text-align: center;
+  }
+}
